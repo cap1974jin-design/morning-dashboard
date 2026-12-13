@@ -1,0 +1,1354 @@
+{
+  "fetched_at": "2026-12-14T03:33:11+09:00",
+  "date": "2026-12-14",
+  "market": {
+    "株価指数": {
+      "日経225": {
+        "symbol": "^N225",
+        "price": 57564.61,
+        "change": -2249.43,
+        "change_pct": -3.76,
+        "history": [
+          61248.5898,
+          60819.3594,
+          61142.3516,
+          59662.0195,
+          58860.4297,
+          59024.2812,
+          59444.2109,
+          56436.6484,
+          58644.6289,
+          57011.6211,
+          57499.1602,
+          58711.1094,
+          60070.75,
+          60355.8516,
+          60632.7305,
+          61609.8984,
+          59944.7305,
+          59623.3594,
+          60012.3281,
+          59354.9883,
+          59814.0391,
+          57564.6094
+        ],
+        "note": ""
+      },
+      "日経225先物": {
+        "symbol": "NIY=F",
+        "price": 58570.0,
+        "change": 400.0,
+        "change_pct": 0.69,
+        "history": [
+          61885.0,
+          61198.0,
+          61065.0,
+          59205.0,
+          58890.0,
+          58835.0,
+          57900.0,
+          54555.0,
+          57960.0,
+          57405.0,
+          57345.0,
+          58970.0,
+          59990.0,
+          61190.0,
+          61150.0,
+          61785.0,
+          60150.0,
+          59065.0,
+          59620.0,
+          60400.0,
+          58170.0,
+          58570.0
+        ],
+        "note": "CME・円建て"
+      },
+      "S&P500": {
+        "symbol": "^GSPC",
+        "price": 7066.17,
+        "change": 19.6,
+        "change_pct": 0.28,
+        "history": [
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699
+        ],
+        "note": ""
+      },
+      "NASDAQ": {
+        "symbol": "^IXIC",
+        "price": 23587.96,
+        "change": 253.62,
+        "change_pct": 1.09,
+        "history": [
+          25466.1895,
+          25366.0898,
+          25136.2695,
+          24509.7598,
+          24328.3809,
+          24429.8809,
+          23879.1992,
+          22617.7305,
+          24089.5605,
+          23733.5391,
+          23585.8008,
+          24129.5,
+          24479.2109,
+          24800.0508,
+          24689.0098,
+          24773.0195,
+          24186.7793,
+          23826.0391,
+          24026.1094,
+          24063.3809,
+          23334.3398,
+          23587.9609
+        ],
+        "note": ""
+      },
+      "ダウ平均": {
+        "symbol": "^DJI",
+        "price": 48993.88,
+        "change": -154.71,
+        "change_pct": -0.31,
+        "history": [
+          52486.4883,
+          52297.0898,
+          52347.5508,
+          51608.1719,
+          50759.4219,
+          50198.1719,
+          49097.0586,
+          48147.3281,
+          49595.3086,
+          50018.6992,
+          50182.9492,
+          50774.9414,
+          50823.7305,
+          50935.3281,
+          51257.3203,
+          51156.8711,
+          50760.7891,
+          50420.6094,
+          50738.8008,
+          50735.1719,
+          49148.5898,
+          48993.8789
+        ],
+        "note": ""
+      }
+    },
+    "為替": {
+      "USD/JPY": {
+        "symbol": "USDJPY=X",
+        "price": 161.56,
+        "change": 0.47,
+        "change_pct": 0.29,
+        "history": [
+          159.734,
+          159.875,
+          159.78,
+          159.523,
+          159.504,
+          159.381,
+          159.707,
+          158.931,
+          159.009,
+          159.262,
+          159.215,
+          159.281,
+          159.561,
+          159.611,
+          160.71,
+          160.578,
+          160.935,
+          160.74,
+          160.332,
+          160.734,
+          161.094,
+          161.56
+        ],
+        "note": ""
+      },
+      "EUR/JPY": {
+        "symbol": "EURJPY=X",
+        "price": 173.91,
+        "change": 0.05,
+        "change_pct": 0.03,
+        "history": [
+          176.659,
+          176.158,
+          175.437,
+          175.335,
+          174.867,
+          175.168,
+          174.374,
+          173.444,
+          174.579,
+          174.654,
+          174.724,
+          174.452,
+          173.7,
+          174.499,
+          174.149,
+          174.017,
+          173.936,
+          174.301,
+          174.646,
+          175.451,
+          173.865,
+          173.913
+        ],
+        "note": ""
+      },
+      "GBP/JPY": {
+        "symbol": "GBPJPY=X",
+        "price": 208.16,
+        "change": -0.37,
+        "change_pct": -0.18,
+        "history": [
+          211.536,
+          211.169,
+          210.316,
+          210.618,
+          209.525,
+          208.993,
+          208.104,
+          207.259,
+          208.81,
+          208.747,
+          208.762,
+          208.959,
+          208.144,
+          209.159,
+          209.024,
+          208.64,
+          208.703,
+          208.386,
+          209.203,
+          210.229,
+          208.533,
+          208.161
+        ],
+        "note": ""
+      }
+    },
+    "金利・リスク": {
+      "米10年債利回り": {
+        "symbol": "^TNX",
+        "price": 4.88,
+        "change": -0.05,
+        "change_pct": -0.93,
+        "history": [
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883
+        ],
+        "note": ""
+      },
+      "VIX": {
+        "symbol": "^VIX",
+        "price": 23.25,
+        "change": -2.98,
+        "change_pct": -11.36,
+        "history": [
+          18.7,
+          19.3,
+          22.91,
+          25.46,
+          24.56,
+          28.44,
+          35.89,
+          26.62,
+          26.36,
+          28.29,
+          26.8,
+          23.81,
+          21.96,
+          19.26,
+          18.38,
+          18.46,
+          21.67,
+          23.26,
+          21.83,
+          20.73,
+          26.23,
+          23.25
+        ],
+        "note": ""
+      }
+    },
+    "暗号資産": {
+      "BTC/USD": {
+        "symbol": "BTC-USD",
+        "price": 48050.14,
+        "change": 448.08,
+        "change_pct": 0.94,
+        "history": [
+          61161.9102,
+          61210.9844,
+          59747.7656,
+          60378.1992,
+          60494.7109,
+          59866.3711,
+          59321.4219,
+          59959.4844,
+          59535.6602,
+          59621.582,
+          58867.9922,
+          52760.8906,
+          45358.2891,
+          43018.3359,
+          46408.9492,
+          47403.4336,
+          47297.5195,
+          50420.1289,
+          46876.6289,
+          46930.4453,
+          47602.0625,
+          48050.1406
+        ],
+        "note": ""
+      },
+      "ETH/USD": {
+        "symbol": "ETH-USD",
+        "price": 1477.26,
+        "change": 19.55,
+        "change_pct": 1.34,
+        "history": [
+          1721.0757,
+          1708.8513,
+          1677.6948,
+          1690.769,
+          1687.7418,
+          1661.0833,
+          1645.991,
+          1654.6525,
+          1663.0746,
+          1661.6531,
+          1645.0164,
+          1610.955,
+          1412.3503,
+          1327.8859,
+          1431.2723,
+          1442.1001,
+          1428.8314,
+          1509.6072,
+          1448.0616,
+          1448.6273,
+          1457.7064,
+          1477.26
+        ],
+        "note": ""
+      }
+    },
+    "コモディティ": {
+      "金 (Gold)": {
+        "symbol": "GC=F",
+        "price": 3743.7,
+        "change": -2.1,
+        "change_pct": -0.06,
+        "history": [
+          4000.5,
+          3885.3,
+          3886.3,
+          3853.0,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7
+        ],
+        "note": ""
+      },
+      "原油 (WTI)": {
+        "symbol": "CL=F",
+        "price": 77.2,
+        "change": -4.71,
+        "change_pct": -5.75,
+        "history": [
+          86.53,
+          88.74,
+          88.56,
+          85.72,
+          86.01,
+          83.26,
+          83.21,
+          83.98,
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          82.4,
+          86.41,
+          86.99,
+          84.36,
+          83.15,
+          81.59,
+          82.29,
+          82.01,
+          81.91,
+          77.2
+        ],
+        "note": ""
+      }
+    }
+  },
+  "news": {
+    "マーケット": [
+      {
+        "title": "ANA不正アクセス検知で“予防的措置”会員サービス停止 国内貨物便も荷物受付を一時停止に 日本郵便・ヤマト運輸・佐川急便などに影響も（TBS NEWS DIG Powered by JNN）",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jamtIc0lTYmVwU3loRkpVMVNmSjBGUS1WWkR0OHVXUUgwRVd3TTZCYkU0WG5HeVJ5X0tmSUdIeklkN3I1b0d3ekFnWlJmRDkwckxXT2ZZaFllMGVrOGVJbkhyVFdXLWYxdC0xc3d4LUZFbVRTRVBrY3czYnJWNnc?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "Sun, 13 Dec 2026 11:36:50 GMT",
+        "time_jst": "2026-12-13T20:36+09:00",
+        "sources": [
+          "Yahoo!ニュース",
+          "Yahoo経済",
+          "Impress Watch"
+        ],
+        "coverage": 3
+      },
+      {
+        "title": "利上げ公算大 住宅ローン負担は",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93bE9GQWFaaUhwWEVpNHN4ZW5ibF9aVnJ1dTdMaHlIYjVxTXA0YUl0WmNsNEZGWElxNDk0alJMVG5JMFFoUUNlQnFEWDc4TVg4?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "Sun, 13 Dec 2026 13:22:23 GMT",
+        "time_jst": "2026-12-13T22:22+09:00",
+        "sources": [
+          "Yahoo!ニュース",
+          "Yahoo経済"
+        ],
+        "coverage": 2
+      },
+      {
+        "title": "日経平均株価の指数情報・推移",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
+        "source": "Yahoo!ファイナンス",
+        "published": "Sun, 13 Dec 2026 13:40:50 GMT",
+        "time_jst": "2026-12-13T22:40+09:00",
+        "sources": [
+          "Yahoo!ファイナンス"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "日銀の12月追加利上げ観測が急浮上…政策金利1.50％、来春1.75％で「長期金利3％台」の足音。日本株の海外勢マネーとJリート・不動産市場に迫る〈2027年・金利上昇の波〉（THE GOLD ONLINE（ゴールドオンライン））",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94VDdZaHVUd2lBc19oUzNrZDE2NE5IMEdEWC1SbW1sSnZrc0c2bWRvdWtmNl9RaXRScEFFcE5mSkJmdTFobHFJdjVuZkhsakRuVDNPamRWaUlXU3ZLd3I4RjhVWndBUjROaXZJLTZ2MEx4TWtsQnpJaTVvWjFlakU?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "Sun, 13 Dec 2026 01:00:36 GMT",
+        "time_jst": "2026-12-13T10:00+09:00",
+        "sources": [
+          "Yahoo!ニュース"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
+        "source": "Yahoo!ファイナンス",
+        "published": "Sun, 13 Dec 2026 16:44:12 GMT",
+        "time_jst": "2026-12-14T01:44+09:00",
+        "sources": [
+          "Yahoo!ファイナンス"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "再処理工場 完成約2年延期で調整",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yS1EzUmdHelp2UmhZUEFGVzZ1UmJRM3g3dW1JZlZtamdHNF84YmNTN2RDUGQxY0hDWXVhQjdaSDVoWnJoQ2VJSW5CUkVQMFcy?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "Sat, 12 Dec 2026 23:39:24 GMT",
+        "time_jst": "2026-12-13T08:39+09:00",
+        "sources": [
+          "Yahoo!ニュース"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "今週の【重要イベント】日銀短観、米小売売上高、日銀政策金利発表 (12月14日～20日)",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaTNCc3pKSVBtRGdlRmVSLUpHUGU4cVBPSjBtejc4aWxRSTF1SU9iX0kya3RZbDZnZFhCcGt1a1dyVXRETlZRbHB3UnktaUVwaHEtbHJRdHp3ZkUzZWgtaA?oc=5",
+        "source": "株探",
+        "published": "Sun, 13 Dec 2026 08:30:00 GMT",
+        "time_jst": "2026-12-13T17:30+09:00",
+        "sources": [
+          "株探"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "eMAXIS Slim国内株式(日経平均)【03311182】：基準価格・投資信託情報",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zdkVBRWpTSVZ3Y2YxbjVlS2RTTG5aZElFZGx6Vnd3Y1BJUk9KSVduckVyUnUxZWFtcFN4em5TbXJQcUUwanQ0c1FmMVRvMFNDdGR4cw?oc=5",
+        "source": "Yahoo!ファイナンス",
+        "published": "Sun, 13 Dec 2026 17:00:46 GMT",
+        "time_jst": "2026-12-14T02:00+09:00",
+        "sources": [
+          "Yahoo!ファイナンス"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "ラトニック氏、ベッセント氏に責任転嫁か…エヌビディア半導体の中国迂回輸出で公聴会に追及訴え",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lMTdPYkJmNEE3b0VEcjlNQ1pJbkY5dEU2cGltRmNJX1l1WVhEWmFMRzlxT0dmZkNRYWVUTG93OXpsdWtBZjF1RVprdzJxVVJwY25vWnJLOWI4aWctakUzVlc1Q04?oc=5",
+        "source": "読売新聞",
+        "published": "Sat, 12 Dec 2026 20:00:00 GMT",
+        "time_jst": "2026-12-13T05:00+09:00",
+        "sources": [
+          "読売新聞"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "ドルが対ユーロで8週連続高、FRB追加利上げ観測が支え 円は161円台で介入警戒続く",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zNEZGeEJjb2VaazhOMmFSRU9RTHZJb290Q2x0TVNFZ05oMXJpYXoxUmpDREZaMUtYZGV0MXh4MDNxdVlyamtxTTQzMWZnMUxrNDYyUjJxeGdXdXJsWVFRNFRTSkRLMDNRV2xPSjNJSVJoQjVz?oc=5",
+        "source": "BigGo ファイナンス",
+        "published": "Sun, 13 Dec 2026 08:35:00 GMT",
+        "time_jst": "2026-12-13T17:35+09:00",
+        "sources": [
+          "BigGo ファイナンス"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "インベスコ 世界厳選株式オープン＜為替ヘッジなし＞(毎月決算型)【18312991】：基準価格・投資信託情報",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDTjlOZzdQUEdTdXdtbG1meUpMcWtGZmZhdmhuYkhadW1qbURDdkpYMTB2TWF6cWYwSzdTQVlpZ0pXbzZuVl9QMnlFRlFHRC1wMTZydw?oc=5",
+        "source": "Yahoo!ファイナンス",
+        "published": "Sun, 13 Dec 2026 16:42:12 GMT",
+        "time_jst": "2026-12-14T01:42+09:00",
+        "sources": [
+          "Yahoo!ファイナンス"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "米国は2027年に2〜3回利上げの見通し、借り入れや資産運用にどう備える",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xbEVzTnNEQVVyVEt1M2R0MDFUNFhmaGltdmh0Q0s5MHZzN09mbE13NExQYno4Umk1RkZOWXV3NThVNGtucHVLM3VNbVpGazZuRlFJM3NCTmlHMDNrdVczYW1NR2tPVk1qMFN2OUtyS1VGc3poMVF4MXNiNW5ZZ2M?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "Sun, 13 Dec 2026 07:30:00 GMT",
+        "time_jst": "2026-12-13T16:30+09:00",
+        "sources": [
+          "Yahoo!ニュース"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "金利引き上げ「機動的に」 日銀委員、７月会合要旨",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tVEREZGlETTQyc0Z3eXpHaXZ6YjJMaWM1RC1wS2VRZlp0ZE9sdUFuZGZUbXFkX1ZQdnJBV1c0a0UzZnBoVjlJd0ZCWVlkZEVmbEVqdDF4WjU2RUtSSzdXMTlBUjU0TGNHTEI5THZqdw?oc=5",
+        "source": "山陽新聞",
+        "published": "Sun, 13 Dec 2026 05:43:52 GMT",
+        "time_jst": "2026-12-13T14:43+09:00",
+        "sources": [
+          "山陽新聞"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
+        "source": "Yahoo!ファイナンス",
+        "published": "Sun, 13 Dec 2026 16:52:41 GMT",
+        "time_jst": "2026-12-14T01:52+09:00",
+        "sources": [
+          "Yahoo!ファイナンス"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "カニや和牛が格安 ワケは賞味期限",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qU2VvM0lkS0pxSzM1Q0h3WFA2U183eTh5dldKSS1IWXpEUUhFUkNqMkQzZkZUTjVUbm5VbEw4WnExUUYxUmVXUzI4S2tSeDVq?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "Sun, 13 Dec 2026 04:44:43 GMT",
+        "time_jst": "2026-12-13T13:44+09:00",
+        "sources": [
+          "Yahoo!ニュース"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "意外に早い？木内登英氏が予測する「政策金利2％」への道",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VblpGWmZBVlRKbURSNWNZa3RyRjVSN1pPQUdtOHZYV3RsOGQ0TGtnYURieC1xOUVLdVRGZDY3S3hIZkRJNmMtYlFyQkUzMFlPZmJvTFBfZks2UFBHekR6UGJncHVsUTdZbEgyZENnV2JRUzVjY0prUmpRNk9nTW8?oc=5",
+        "source": "毎日新聞",
+        "published": "Sat, 12 Dec 2026 21:30:00 GMT",
+        "time_jst": "2026-12-13T06:30+09:00",
+        "sources": [
+          "毎日新聞"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "【今週のマクロ経済】FRB利上げとAI投資への不安で日米株安、日経は週間2,380円安｜来週は日銀・ECB・英中銀",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xME55cU9KYnk5SXRpZkZKQnZjMWk3LTFZdnowbVJNWjM0WUlWd0hBRlM3aTZYYWVlbm9BdWpjUVhRbUhKTVJmZnpmbk9VYVl4TXJhTnJUTEc5bnZqMTBRUg?oc=5",
+        "source": "CRYPTO TIMES",
+        "published": "Sun, 13 Dec 2026 09:08:31 GMT",
+        "time_jst": "2026-12-13T18:08+09:00",
+        "sources": [
+          "CRYPTO TIMES"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "日銀は「利上げも利下げもできる」中央銀行になれるか、普通の金融政策への復帰に欠かせない“信認資本”への投資",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ReGJiX1BSRmd6aGlROTRLV2FPYTR5MTJYd1NSQmJiajZQNkdaUFVyclI5WV9uNHc2Y281RmNteFVYWXZZWWlZbjdxQmY?oc=5",
+        "source": "ダイヤモンド・オンライン",
+        "published": "Sat, 12 Dec 2026 20:15:00 GMT",
+        "time_jst": "2026-12-13T05:15+09:00",
+        "sources": [
+          "ダイヤモンド・オンライン"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "【金利のある世界】100万円を「2％」で5年預けたら利息はいくら？単利なら10万円、半年複利なら10万4622円。期間が長いほど差が開く（LIMO）",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IbWpGQkZRTDd2ODlqZzhkQ3R3ZjBYV2RJTjF6UTkyRnVYRXN3M0JkRWctN2gxTGctV3E1Vjk5WTdXaExaelJ5RzQzRVZTWlg5Sm53bWlzc21BWU1XeTVjZ1V3M05JaEptaG1UNERnUGNOUFhwU0VBR2toN0R6Y00?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "Sun, 13 Dec 2026 10:18:00 GMT",
+        "time_jst": "2026-12-13T19:18+09:00",
+        "sources": [
+          "Yahoo!ニュース"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "マンション地下にデータセンター 水道水や室温上昇トラブル 吉村知事「AI社会に必要だが住民への丁寧な説明が重要」",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UQzF4Ym5PN2xMSFFFRG1fNFRVUjJZX1NLdWdXalk0RTY5V1hrb2lrVll0TXMwemhuMTdoVnJmOFVTWWZkZzJpS1pQYTB3QXBmejFnZDd5bw?oc=5",
+        "source": "TBS NEWS DIG",
+        "published": "Sat, 12 Dec 2026 05:12:00 GMT",
+        "time_jst": "2026-12-12T14:12+09:00",
+        "sources": [
+          "TBS NEWS DIG"
+        ],
+        "coverage": 1
+      }
+    ],
+    "国内・政治経済": [
+      {
+        "title": "マンション12階の部屋で火災、1人死亡、複数人けが　東京都足立区",
+        "link": "http://www.asahi.com/articles/ASVDF4WQRVDFUEFT00LM.html?ref=rss",
+        "source": "朝日新聞",
+        "published": "2026-12-14T00:30:15+09:00",
+        "time_jst": "2026-12-14T00:30+09:00",
+        "sources": [
+          "朝日新聞"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "ＰＦＵ、最終セットで勢い　全日本バレー",
+        "link": "https://www.jiji.com/jc/article?k=2026121300446&g=spo&m=rss",
+        "source": "時事通信",
+        "published": "2026-12-13T21:01:00+09:00",
+        "time_jst": "2026-12-13T21:01+09:00",
+        "sources": [
+          "時事通信"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "発表！ヤバい会社大賞2026､銅メダルはタイムズカー､銀メダルはあのメガバンク､圧巻の金メダルは…？",
+        "link": "https://toyokeizai.net/articles/-/967211?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "published": "Sun, 13 Dec 2026 16:00:00 +0900",
+        "time_jst": "2026-12-13T16:00+09:00",
+        "sources": [
+          "東洋経済"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "「誰のおかげで食べていけると思っているの」小島慶子が夫に言い放って気づいた、自分の残念な本性〈2026年8位〉 - DOL人気記事ランキング",
+        "link": "https://diamond.jp/articles/-/405390",
+        "source": "ダイヤモンド",
+        "published": "Sun, 13 Dec 2026 11:00:00 +0900",
+        "time_jst": "2026-12-13T11:00+09:00",
+        "sources": [
+          "ダイヤモンド"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "小型機墜落、海底の機内に３人とみられる人影…愛媛県沖で民間サルベージ会社の水中カメラ",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hN1h1T0dISDZnaE9DU2E0Z0lnMUJsT1gxREplZXducnVfZHQ3SC1jM1NMRzdJNHduWnFCbVRYU1pDSGVIM1poRFNnQkVHUXRGTWhRM1JScXd1NE5Gc3NtZ2kxWHZvT3FGRWpXT29KdVF5QQ?oc=5",
+        "source": "読売新聞",
+        "published": "Sun, 13 Dec 2026 12:29:00 GMT",
+        "time_jst": "2026-12-13T21:29+09:00",
+        "sources": [
+          "読売新聞"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "イオンモールKYOTOで「不審物」の通報、一時規制　京都駅近く",
+        "link": "http://www.asahi.com/articles/ASVDF2G2WVDFPEFT00RM.html?ref=rss",
+        "source": "朝日新聞",
+        "published": "2026-12-13T20:33:04+09:00",
+        "time_jst": "2026-12-13T20:33+09:00",
+        "sources": [
+          "朝日新聞"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "１５日に米中首脳会談　Ｇ２０閉幕後、夕食会形式で―ロシア大統領はサミット遠隔参加",
+        "link": "https://www.jiji.com/jc/article?k=2026121300026&g=pol&m=rss",
+        "source": "時事通信",
+        "published": "2026-12-13T17:14:00+09:00",
+        "time_jst": "2026-12-13T17:14+09:00",
+        "sources": [
+          "時事通信"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "セールスフォースの四半期売上高が1.8兆円に拡大 スラックは協業ツールから｢エージェントのインフラ｣へ",
+        "link": "https://toyokeizai.net/articles/-/966923?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "published": "Sun, 13 Dec 2026 11:30:00 +0900",
+        "time_jst": "2026-12-13T11:30+09:00",
+        "sources": [
+          "東洋経済"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "「老後はひとりで気楽に暮らしたい」と思っている人に知ってほしいこと［見逃し配信・12月第2週］ - 書籍編集局から",
+        "link": "https://diamond.jp/articles/-/405643",
+        "source": "ダイヤモンド",
+        "published": "Sun, 13 Dec 2026 10:00:00 +0900",
+        "time_jst": "2026-12-13T10:00+09:00",
+        "sources": [
+          "ダイヤモンド"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "【速報】茨城県議選で自民10人落選",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mYl9IeUV6b1IwY0FBdUNRWVFiQXF2a0dzWHFUQnNKNWVtdnFRa1dUMVI3cHNVNkpXU1ZCZlRTb2pZRHhpSlBRTmZfaw?oc=5",
+        "source": "47NEWS",
+        "published": "Sun, 13 Dec 2026 15:17:54 GMT",
+        "time_jst": "2026-12-14T00:17+09:00",
+        "sources": [
+          "47NEWS"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "米国産ジャガイモ病害 別型が発生",
+        "link": "https://news.yahoo.co.jp/pickup/6606011?source=rss",
+        "source": "Yahoo経済",
+        "published": "Sat, 12 Dec 2026 12:43:30 GMT",
+        "time_jst": "2026-12-12T21:43+09:00",
+        "sources": [
+          "Yahoo経済"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "墜落小型機、水中カメラで「3人の人影らしき映像確認」　民間の調査",
+        "link": "http://www.asahi.com/articles/ASVDF3DF2VDFTIPE00YM.html?ref=rss",
+        "source": "朝日新聞",
+        "published": "2026-12-13T20:31:40+09:00",
+        "time_jst": "2026-12-13T20:31+09:00",
+        "sources": [
+          "朝日新聞"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "実態がわからなかった政府の補正予算を解明､元会計検査院長が明らかにした税金の無駄遣い",
+        "link": "https://toyokeizai.net/articles/-/967102?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "published": "Sun, 13 Dec 2026 08:00:00 +0900",
+        "time_jst": "2026-12-13T08:00+09:00",
+        "sources": [
+          "東洋経済"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "【有名経営者が絶賛!!】“ハロプロ村”から出たJuice=JuiceとOCHA NORMAの偉大さ - ビジネス教養としてのアイドル",
+        "link": "https://diamond.jp/articles/-/405287",
+        "source": "ダイヤモンド",
+        "published": "Sun, 13 Dec 2026 08:20:00 +0900",
+        "time_jst": "2026-12-13T08:20+09:00",
+        "sources": [
+          "ダイヤモンド"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "14日(月)は九州～関東で雨 東京都心は9℃と真冬の寒さ 東北は平地でも雪に(気象予報士 吉田 友海)",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qUVQwU2ZIUHFYbnoxbEJNWThjY0dKZjE1X2FUaUwzTFdqVnBlRlUtQVhKTTVoVVYwaThmSm82OEdpZDl4QVJWWk9lU3FSUklJOWpqNU9NSV9aUXdTVmtlRFRzZ2Vqb250MVNF?oc=5",
+        "source": "tenki.jp",
+        "published": "Sun, 13 Dec 2026 09:00:37 GMT",
+        "time_jst": "2026-12-13T18:00+09:00",
+        "sources": [
+          "tenki.jp"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "「退職給付金」ビジネス 問題点は",
+        "link": "https://news.yahoo.co.jp/pickup/6606051?source=rss",
+        "source": "Yahoo経済",
+        "published": "Sun, 13 Dec 2026 00:39:55 GMT",
+        "time_jst": "2026-12-13T09:39+09:00",
+        "sources": [
+          "Yahoo経済"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "環7の衝突事故　車の運転者ら立ち去り→出頭時にアルコール検出か",
+        "link": "http://www.asahi.com/articles/ASVDF22K9VDFOXIE001M.html?ref=rss",
+        "source": "朝日新聞",
+        "published": "2026-12-13T19:22:23+09:00",
+        "time_jst": "2026-12-13T19:22+09:00",
+        "sources": [
+          "朝日新聞"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "日ＥＵ、経済安保協力を深化　ＥＶ優遇除外是正を念頭―首脳会談で合意へ",
+        "link": "https://www.jiji.com/jc/article?k=2026121300362&g=pol&m=rss",
+        "source": "時事通信",
+        "published": "2026-12-13T18:22:00+09:00",
+        "time_jst": "2026-12-13T18:22+09:00",
+        "sources": [
+          "時事通信"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "年末の繁忙期を乗り切るために世界一流がよく使う言葉とは？【世界一流の口癖＃19】 - その仕事、スケールするの？",
+        "link": "https://diamond.jp/articles/-/403493",
+        "source": "ダイヤモンド",
+        "published": "Sun, 13 Dec 2026 08:15:00 +0900",
+        "time_jst": "2026-12-13T08:15+09:00",
+        "sources": [
+          "ダイヤモンド"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "【速報 三島市長選】確定投票率は前回を７ポイント以上上回る（静岡朝日テレビ）",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ucTVtODU4aHRGZ3hHZHJfUWVySlFWUU84THdRSTFGajNMSWozRlh1WWdCUS1YTVplWlBDVDlsTDVReGkzRTRRSmJ4OEFKbm9UTENyM3FXcS1rejBqcW9MQTF3Ry1TMnZ4T3B1bEVNcDRxQ09vNENwYnJDajFNbTQ?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "Sun, 13 Dec 2026 12:17:01 GMT",
+        "time_jst": "2026-12-13T21:17+09:00",
+        "sources": [
+          "Yahoo!ニュース"
+        ],
+        "coverage": 1
+      }
+    ],
+    "国際・地政学": [
+      {
+        "title": "「グローバリズム終焉」宣言　労働者重視の政策訴え―米副大統領",
+        "link": "https://www.jiji.com/jc/article?k=2026121300280&g=int&m=rss",
+        "source": "時事通信",
+        "published": "2026-12-13T14:13:00+09:00",
+        "time_jst": "2026-12-13T14:13+09:00",
+        "sources": [
+          "時事通信",
+          "産経ニュース",
+          "Yahoo国際",
+          "CNN"
+        ],
+        "coverage": 4
+      },
+      {
+        "title": "民主、下院２６０議席獲得の大勝　共和、半世紀ぶり敗北―全勝敗判明、米中間選挙",
+        "link": "https://www.jiji.com/jc/article?k=2026121300263&g=int&m=rss",
+        "source": "時事通信",
+        "published": "2026-12-13T13:18:00+09:00",
+        "time_jst": "2026-12-13T13:18+09:00",
+        "sources": [
+          "時事通信",
+          "時事ドットコム",
+          "Yahoo国際"
+        ],
+        "coverage": 3
+      },
+      {
+        "title": "１３人死亡、１７００人超負傷　破壊工作情報なし―セルビア工場爆発",
+        "link": "https://www.jiji.com/jc/article?k=2026121300184&g=int&m=rss",
+        "source": "時事通信",
+        "published": "2026-12-13T21:59:00+09:00",
+        "time_jst": "2026-12-13T21:59+09:00",
+        "sources": [
+          "時事通信",
+          "Yahoo!ニュース",
+          "CNN"
+        ],
+        "coverage": 3
+      },
+      {
+        "title": "ウクライナでバス2台などに攻撃、計29人死亡　ゼレンスキー氏は「狂気」と非難",
+        "link": "https://www.bbc.com/japanese/articles/cqrmgr7wjmpxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC日本語",
+        "published": "Sat, 12 Dec 2026 02:29:18 GMT",
+        "time_jst": "2026-12-12T11:29+09:00",
+        "sources": [
+          "BBC日本語",
+          "BBC"
+        ],
+        "coverage": 2
+      },
+      {
+        "title": "この苦しみは長すぎる ガザの住民",
+        "link": "https://news.yahoo.co.jp/pickup/6606133?source=rss",
+        "source": "Yahoo国際",
+        "published": "Sun, 13 Dec 2026 13:55:08 GMT",
+        "time_jst": "2026-12-13T22:55+09:00",
+        "sources": [
+          "Yahoo国際",
+          "Yahoo!ニュース"
+        ],
+        "coverage": 2
+      },
+      {
+        "title": "NY地下鉄暴行死、中国人移民遺族への寄付19億円超に",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFZzBudWZkM2VyS3lMbUFqVDhhdDlBMlcyMXpFNld5bXBIOHhPREpEVnA3Q3RUVGN4U2ZSTE9xNTBESHJsb094SVhQUkRYcDdjZUHSAVRBVV95cUxOdlRWckx1OVJheU5zM21BSDlZbGxJTTNqS0x4OXpXYXd0OFl3cnZNc0xsdUh1WGVGNUwtTkVoTERwM1RSRVFvRzJ1aGZXaThRUGx0REs?oc=5",
+        "source": "AFPBB News",
+        "published": "Sun, 13 Dec 2026 09:00:00 GMT",
+        "time_jst": "2026-12-13T18:00+09:00",
+        "sources": [
+          "AFPBB News",
+          "Yahoo国際"
+        ],
+        "coverage": 2
+      },
+      {
+        "title": "露 新型ICBMを2カ月前に実戦配備",
+        "link": "https://news.yahoo.co.jp/pickup/6606113?source=rss",
+        "source": "Yahoo国際",
+        "published": "Sun, 13 Dec 2026 10:33:18 GMT",
+        "time_jst": "2026-12-13T19:33+09:00",
+        "sources": [
+          "Yahoo国際",
+          "Yahoo!ニュース"
+        ],
+        "coverage": 2
+      },
+      {
+        "title": "化石発見の巨大クジラ、史上最も重い動物か　推定体重85～340トン　23年研究",
+        "link": "https://www.cnn.co.jp/fringe/35256281.html?ref=rss",
+        "source": "CNN",
+        "published": "2026-12-13T19:43:00+09:00",
+        "time_jst": "2026-12-13T19:43+09:00",
+        "sources": [
+          "CNN"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "トランプ氏、Ｇ２０閉幕後に習主席と夕食会 会談後の発表「予定なし」（ロイター）",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOalhIZXhDTXV2STh0UWc5cERsZm1ZaXQ0QjYyMjZObm92cnZuOFgwQkJGcFBQajlIeGJDNk5zTDRSRWxFdjZYNVk3dFBMQ3lZQUd5MXVwZ3pWbjVOWnN6ZV9zQ3JOSmtfYTNKUXNEWEhGbF9DbDNvQWxWOURGRzg?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "Sun, 13 Dec 2026 10:46:36 GMT",
+        "time_jst": "2026-12-13T19:46+09:00",
+        "sources": [
+          "Yahoo!ニュース"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "南京事件式典 演説で日本批判が増",
+        "link": "https://news.yahoo.co.jp/pickup/6606087?source=rss",
+        "source": "Yahoo国際",
+        "published": "Sun, 13 Dec 2026 06:44:49 GMT",
+        "time_jst": "2026-12-13T15:44+09:00",
+        "sources": [
+          "Yahoo国際"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "ハリー英王子夫妻や元英首相らのパスポート情報が流出か……各国の入管システムの欠陥を米研究者が指摘",
+        "link": "https://www.bbc.com/japanese/articles/cxm2mgl08mldo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC日本語",
+        "published": "Sat, 12 Dec 2026 01:06:31 GMT",
+        "time_jst": "2026-12-12T10:06+09:00",
+        "sources": [
+          "BBC日本語"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "G20サミット、プーチン氏がオンライン参加へ　トランプ氏が示唆",
+        "link": "https://www.cnn.co.jp/usa/35256280.html?ref=rss",
+        "source": "CNN",
+        "published": "2026-12-13T18:53:00+09:00",
+        "time_jst": "2026-12-13T18:53+09:00",
+        "sources": [
+          "CNN"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "トランプ氏、ゼレンスキー氏に電話で「モスクワを訪れプーチン氏と直接交渉を」…ロシア寄り姿勢鮮明",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CR3hmd1Z0Y2o3Vm9WMUFUTGxpb2ZSd1BmcThqQXU3aG93ZGVRdUxsbVNfeEF4RDFyRUdtaDVFNFJjdGo0bVR0QTVQRGpvZVI3M0Y5TENFb2F0ZTkwdlp3Rk13?oc=5",
+        "source": "読売新聞",
+        "published": "Sun, 13 Dec 2026 05:41:00 GMT",
+        "time_jst": "2026-12-13T14:41+09:00",
+        "sources": [
+          "読売新聞"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "ウクライナとロシア、一時停戦を支持　クリスマスと新年に合わせトランプ氏が働きかけ",
+        "link": "https://www.bbc.com/japanese/articles/c5wy4mxjrmnzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC日本語",
+        "published": "Sat, 12 Dec 2026 00:19:34 GMT",
+        "time_jst": "2026-12-12T09:19+09:00",
+        "sources": [
+          "BBC日本語"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "【分析】米共和党にバンス氏排除の動き　28年大統領選に向け急展開",
+        "link": "https://www.cnn.co.jp/usa/35256279.html?ref=rss",
+        "source": "CNN",
+        "published": "2026-12-13T17:56:00+09:00",
+        "time_jst": "2026-12-13T17:56+09:00",
+        "sources": [
+          "CNN"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "英ダイアナ元妃の「リベンジドレス」に9億円超、チリの博物館が落札",
+        "link": "https://www.bbc.com/japanese/articles/cm4gnyj45ye4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC日本語",
+        "published": "Sat, 12 Dec 2026 01:51:34 GMT",
+        "time_jst": "2026-12-12T10:51+09:00",
+        "sources": [
+          "BBC日本語"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "ハリウッドの「スリム至上主義」に挑むセレブスタイリスト　「細身重視」への揺り戻しに対抗",
+        "link": "https://www.cnn.co.jp/style/fashion/35256275.html?ref=rss",
+        "source": "CNN",
+        "published": "2026-12-13T16:00:00+09:00",
+        "time_jst": "2026-12-13T16:00+09:00",
+        "sources": [
+          "CNN"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "タイ桟橋事故 5邦人含む24人けが",
+        "link": "https://news.yahoo.co.jp/pickup/6606136?source=rss",
+        "source": "Yahoo国際",
+        "published": "Sun, 13 Dec 2026 14:34:54 GMT",
+        "time_jst": "2026-12-13T23:34+09:00",
+        "sources": [
+          "Yahoo国際"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "ナポレオンの剣、5.5億円で落札　フランス国外への持ち出しは禁止",
+        "link": "https://www.bbc.com/japanese/articles/cqrmgr7jlz9do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC日本語",
+        "published": "Sat, 12 Dec 2026 02:28:14 GMT",
+        "time_jst": "2026-12-12T11:28+09:00",
+        "sources": [
+          "BBC日本語"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "動物園から脱走した「殺人トラ」を捕獲　ネット上で一大ブーム巻き起こす　インド",
+        "link": "https://www.cnn.co.jp/world/35256276.html?ref=rss",
+        "source": "CNN",
+        "published": "2026-12-13T14:48:00+09:00",
+        "time_jst": "2026-12-13T14:48+09:00",
+        "sources": [
+          "CNN"
+        ],
+        "coverage": 1
+      }
+    ],
+    "テック": [
+      {
+        "title": "国税庁のWebサイトが約3日ぶりに復旧　e-Taxなど6サイトが運用再開も、電子入札システムはまだ停止",
+        "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news009.html",
+        "source": "ITmedia",
+        "published": "Sun, 13 Dec 2026 14:00:00 +0900",
+        "time_jst": "2026-12-13T14:00+09:00",
+        "sources": [
+          "ITmedia"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "Anthropicが世界中の50万人に「AIは生活を変えたか？」「AI開発企業に何を望むか？」などを聞いた調査結果を公開",
+        "link": "https://gigazine.net/news/20261213-anthropic-thoughts-ai/",
+        "source": "GIGAZINE",
+        "published": "Sun, 13 Dec 2026 22:00:00 +0900",
+        "time_jst": "2026-12-13T22:00+09:00",
+        "sources": [
+          "GIGAZINE"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "Agoda CCOが語る生成AIの戦略",
+        "link": "https://news.yahoo.co.jp/pickup/6606105?source=rss",
+        "source": "Yahoo IT",
+        "published": "Sun, 13 Dec 2026 09:44:49 GMT",
+        "time_jst": "2026-12-13T18:44+09:00",
+        "sources": [
+          "Yahoo IT"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "楽天モバイル「30GB/月」が6カ月～1年無料に　楽天グループ第30期株主優待の注意点を整理",
+        "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news008.html",
+        "source": "ITmedia",
+        "published": "Sun, 13 Dec 2026 13:15:00 +0900",
+        "time_jst": "2026-12-13T13:15+09:00",
+        "sources": [
+          "ITmedia"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "旧世代OS風のGUIなのにAIエージェント対応なLinuxデスクトップ環境「Olo Desktop」",
+        "link": "https://gigazine.net/news/20261213-olo-desktop/",
+        "source": "GIGAZINE",
+        "published": "Sun, 13 Dec 2026 20:50:00 +0900",
+        "time_jst": "2026-12-13T20:50+09:00",
+        "sources": [
+          "GIGAZINE"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "Alexa+を1カ月使った　あまり変わらないけれどそれでいい",
+        "link": "https://www.watch.impress.co.jp/docs/topic/watchplus/2163753.html",
+        "source": "Impress Watch",
+        "published": "2026-12-13T09:30:00+09:00",
+        "time_jst": "2026-12-13T09:30+09:00",
+        "sources": [
+          "Impress Watch"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "俵さん SNSで素敵なことシェアを",
+        "link": "https://news.yahoo.co.jp/pickup/6606084?source=rss",
+        "source": "Yahoo IT",
+        "published": "Sun, 13 Dec 2026 06:07:12 GMT",
+        "time_jst": "2026-12-13T15:07+09:00",
+        "sources": [
+          "Yahoo IT"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "総務省会議でソフトバンクが「原則、規制なし」を提唱――宮川社長はモバイル事業に興味はあるのか",
+        "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news007.html",
+        "source": "ITmedia",
+        "published": "Sun, 13 Dec 2026 11:00:00 +0900",
+        "time_jst": "2026-12-13T11:00+09:00",
+        "sources": [
+          "ITmedia"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功",
+        "link": "https://gigazine.net/news/20261213-3d-print-titanium-alloy/",
+        "source": "GIGAZINE",
+        "published": "Sun, 13 Dec 2026 18:00:00 +0900",
+        "time_jst": "2026-12-13T18:00+09:00",
+        "sources": [
+          "GIGAZINE"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "OpenAI、最上位モデル「GPT‑6.3 Astra」　1日以上の自律動作、動画・音声を直接理解",
+        "link": "https://www.watch.impress.co.jp/docs/news/2164298.html",
+        "source": "Impress Watch",
+        "published": "2026-12-12T11:19:16+09:00",
+        "time_jst": "2026-12-12T11:19+09:00",
+        "sources": [
+          "Impress Watch"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "情報教育の拡充 人材不足など課題",
+        "link": "https://news.yahoo.co.jp/pickup/6606014?source=rss",
+        "source": "Yahoo IT",
+        "published": "Sat, 12 Dec 2026 12:51:43 GMT",
+        "time_jst": "2026-12-12T21:51+09:00",
+        "sources": [
+          "Yahoo IT"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "「INFOBAR ZERO」の購入をためらう理由　予備回線に最適でも「日常で使いこなしたい」本音",
+        "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news002.html",
+        "source": "ITmedia",
+        "published": "Sun, 13 Dec 2026 10:00:00 +0900",
+        "time_jst": "2026-12-13T10:00+09:00",
+        "sources": [
+          "ITmedia"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成",
+        "link": "https://gigazine.net/news/20261213-kyoko-maekawa-wins-hanshin-jf/",
+        "source": "GIGAZINE",
+        "published": "Sun, 13 Dec 2026 17:24:00 +0900",
+        "time_jst": "2026-12-13T17:24+09:00",
+        "sources": [
+          "GIGAZINE"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "G-SHOCK新型グラビティマスター、パイロット仕様のナイロンベルト",
+        "link": "https://www.watch.impress.co.jp/docs/news/2163217.html",
+        "source": "Impress Watch",
+        "published": "2026-12-12T10:00:00+09:00",
+        "time_jst": "2026-12-12T10:00+09:00",
+        "sources": [
+          "Impress Watch"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "闘病の子ら メタバースで修学旅行",
+        "link": "https://news.yahoo.co.jp/pickup/6606006?source=rss",
+        "source": "Yahoo IT",
+        "published": "Sat, 12 Dec 2026 11:56:55 GMT",
+        "time_jst": "2026-12-12T20:56+09:00",
+        "sources": [
+          "Yahoo IT"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "「Google Pixel Watch 5（41mm）」がAmazonで最大13％オフの5万円台に",
+        "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news006.html",
+        "source": "ITmedia",
+        "published": "Sun, 13 Dec 2026 10:00:00 +0900",
+        "time_jst": "2026-12-13T10:00+09:00",
+        "sources": [
+          "ITmedia"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止",
+        "link": "https://gigazine.net/news/20261213-google-paused-work-with-mercor/",
+        "source": "GIGAZINE",
+        "published": "Sun, 13 Dec 2026 15:00:00 +0900",
+        "time_jst": "2026-12-13T15:00+09:00",
+        "sources": [
+          "GIGAZINE"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "【いつモノコト】「Nape Pro」でトラックボールデビュー　もう手放せない!",
+        "link": "https://www.watch.impress.co.jp/docs/series/itsmo/2163771.html",
+        "source": "Impress Watch",
+        "published": "2026-12-12T09:20:00+09:00",
+        "time_jst": "2026-12-12T09:20+09:00",
+        "sources": [
+          "Impress Watch"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "若者8割生成AI利用「大事な存在」",
+        "link": "https://news.yahoo.co.jp/pickup/6606001?source=rss",
+        "source": "Yahoo IT",
+        "published": "Sat, 12 Dec 2026 10:58:13 GMT",
+        "time_jst": "2026-12-12T19:58+09:00",
+        "sources": [
+          "Yahoo IT"
+        ],
+        "coverage": 1
+      },
+      {
+        "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+        "link": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+        "source": "ITmedia",
+        "published": "Sun, 13 Dec 2026 07:57:07 +0900",
+        "time_jst": "2026-12-13T07:57+09:00",
+        "sources": [
+          "ITmedia"
+        ],
+        "coverage": 1
+      }
+    ]
+  }
+}
